@@ -17,6 +17,10 @@ export default defineConfig({
 					],
 				},
 				{
+					label: 'Articles',
+					items: [{ autogenerate: { directory: 'articles' } }],
+				},
+				{
 					label: 'Reference',
 					items: [{ autogenerate: { directory: 'reference' } }],
 				},
