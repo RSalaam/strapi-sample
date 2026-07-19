@@ -1,2 +1,2 @@
 # strapi-sample
-Sample using Scrapi CMS
+Sample using Strapi CMS
